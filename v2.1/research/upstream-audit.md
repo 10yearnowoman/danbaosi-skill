@@ -22,6 +22,12 @@
 - `skills/viral-director/SKILL.md` — `b6083329c218d453e0fc1189ca26e29863bf2235` ([原文件](https://github.com/Jacky-yam886/viral-director/blob/main/skills/viral-director/SKILL.md))
 - `skills/viral-director/scripts/score_script.py` — `f6d2930d663d669c2132e0d4f67196bcda67c095` ([原文件](https://github.com/Jacky-yam886/viral-director/blob/main/skills/viral-director/scripts/score_script.py))
 - `LICENSE` — `6f91464cf6e4e595da69b5d1c0321403c8689ff2` ([原文件](https://github.com/Jacky-yam886/viral-director/blob/main/LICENSE))
+- `skills/viral-director/references/account-dna.md` — `1dc9c2b30b3f2554a59ef3511e950e055ba3cfab` ([原文件](https://github.com/Jacky-yam886/viral-director/blob/main/skills/viral-director/references/account-dna.md))
+- `skills/viral-director/references/feedback-loop.md` — `c29af00067c40c92df586589d73d10a3a4fcf82f` ([原文件](https://github.com/Jacky-yam886/viral-director/blob/main/skills/viral-director/references/feedback-loop.md))
+- `skills/viral-director/references/hook-library.md` — `7ff4cb4e01454a657ce881b551a31275faedcee1` ([原文件](https://github.com/Jacky-yam886/viral-director/blob/main/skills/viral-director/references/hook-library.md))
+- `skills/viral-director/references/quality-rubric.md` — `e80b19d1ae5ee35b1e12807c0133c3026b3a8c8a` ([原文件](https://github.com/Jacky-yam886/viral-director/blob/main/skills/viral-director/references/quality-rubric.md))
+- `skills/viral-director/references/script-structures.md` — `6b84d6b5f02bcef65f08d904855459f62dc6b446` ([原文件](https://github.com/Jacky-yam886/viral-director/blob/main/skills/viral-director/references/script-structures.md))
+- `skills/viral-director/references/topic-strategy.md` — `bd235b99d15efa0581bb0b04846e02f064b705d4` ([原文件](https://github.com/Jacky-yam886/viral-director/blob/main/skills/viral-director/references/topic-strategy.md))
 
 ## [SupereeeYunjiu/self-media-os](https://github.com/SupereeeYunjiu/self-media-os)
 需求/转述/结构过滤、将专业知识翻译为真实用户决策、表达判断而不做信息工具；观察和反例机制。保留原创判断、不照搬角色、套路、命名或语气，不接受结构决定爆款、投流普适、未经验证的算法与心理断言；不利用假故事或刻意延迟答案。
@@ -46,6 +52,8 @@
 - `skills/content-strategy/SKILL.md` — `f873648acbc2a1fafabb2ed73bdbffe0d9ab21c7` ([原文件](https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md))
 - `skills/attribution/SKILL.md` — `28e842dcbed27e254e8d950af8b5a892798c6f44` ([原文件](https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/SKILL.md))
 - `LICENSE` — `7c48dd638a9ebed49a8ef0c0c4eea90105381cdf` ([原文件](https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE))
+- `skills/social/SKILL.md` — `c552ce1ad653ae46daa143add7493028dcc62e29` ([原文件](https://github.com/coreyhaines31/marketingskills/blob/main/skills/social/SKILL.md))
+- `skills/ab-testing/SKILL.md` — `ca1746a81763ad6dfa73569f9eb6cee2f3ebb5f8` ([原文件](https://github.com/coreyhaines31/marketingskills/blob/main/skills/ab-testing/SKILL.md))
 
 ## [charlie947/social-media-skills](https://github.com/charlie947/social-media-skills)
 真实语料而非虚构声音；脚本表达可拍、内容矩阵、审稿与校准。采用人设来源/审稿锚点，不照搬分数权重与预测；没有张老师录音就不声称复刻。
